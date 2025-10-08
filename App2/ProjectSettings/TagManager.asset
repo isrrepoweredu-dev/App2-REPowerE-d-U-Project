@@ -15,6 +15,26 @@ TagManager:
   - battery
   - cone
   - soltov
+  - pv1
+  - pv2
+  - pv3
+  - pv4
+  - pv5
+  - pv6
+  - pv7
+  - pv8
+  - pv9
+  - pv10
+  - pv11
+  - pv12
+  - charg1
+  - car1
+  - heat1
+  - swit1
+  - swit2
+  - powerwall1
+  - smart1
+  - bat2
   layers:
   - Default
   - TransparentFX

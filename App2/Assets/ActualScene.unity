@@ -224,8 +224,14 @@ MonoBehaviour:
   nextButton: {fileID: 1843358314}
   nextButtonText: {fileID: 1843358312}
   solarDefaultMat: {fileID: 0}
+  batteryDefaultMat: {fileID: 0}
+  chargerDefaultMat: {fileID: 0}
+  carDefaultMat: {fileID: 0}
+  heatpumpDefaultMat: {fileID: 0}
+  thermostatDefaultMat: {fileID: 0}
+  meterDefaultMat: {fileID: 0}
   switchboardDefaultMat: {fileID: 0}
-  smartenergyDefaultMat: {fileID: 0}
+  materialight: {fileID: 2100000, guid: 0beda74b5962e6f4e8d80f32b0c175d8, type: 2}
   typingSpeed: 0.000001
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
@@ -282,9 +288,8 @@ MonoBehaviour:
   - By optimizing the use of solar energy, the smart thermostat further reduces reliance
     on the grid, ensuring that heating and cooling are provided with minimal energy
     consumption, particularly during peak solar hours.
-  - A household appliance, such as a washing machine, has been activated. The system
-    intelligently schedules appliances to run during periods of high solar energy
-    production, ensuring maximum energy efficiency and minimizing grid dependency.
+  - The system intelligently schedules appliances to run during periods of high solar
+    energy production, ensuring maximum energy efficiency and minimizing grid dependency.
   - This smart scheduling ensures that appliances use clean energy whenever possible,
     reducing strain on the battery and decreasing electricity costs by relying on
     solar energy during peak sunlight hours.

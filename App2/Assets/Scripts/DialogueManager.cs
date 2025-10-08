@@ -14,8 +14,14 @@ public class DialogueManager : MonoBehaviour
     public TextMeshProUGUI nextButtonText; // Changed to TMP
 
     public Material solarDefaultMat;
+    public Material batteryDefaultMat;
+    public Material chargerDefaultMat;
+    public Material carDefaultMat;
+    public Material heatpumpDefaultMat;
+    public Material thermostatDefaultMat;
+    public Material meterDefaultMat;
     public Material switchboardDefaultMat;
-    public Material smartenergyDefaultMat;
+    public Material materialight;
 
     [Header("Typewriter Effect")]
     public float typingSpeed = 0.05f; // Time between characters
@@ -34,9 +40,8 @@ public class DialogueManager : MonoBehaviour
     private GameObject soltovarrows;
     private GameObject tesla;
     private GameObject heatpump;
-    private GameObject switchboard;
-    private GameObject smartenergy;
-    private GameObject arrow1; //sun to solar pv
+    private GameObject thermostat;
+   
     void Start()
     {
         // Initialize the dialogue system
@@ -48,7 +53,59 @@ public class DialogueManager : MonoBehaviour
         // Start with the first dialogue
         StartDialogue();
     }
+    private void HighlightHeatpump(string tag)
+    {
+        GameObject heatpump = GameObject.FindWithTag(tag);
+        if (heatpump == null)
+        {
+            Debug.LogWarning("No object with tag 'heatpump' found in the scene.");
+            return;
+        }
 
+        Renderer renderer = heatpump.GetComponent<Renderer>();
+        if (renderer == null)
+        {
+            Debug.LogWarning("Heatpump object does not have a Renderer component.");
+            return;
+        }
+
+        if (materialight != null)
+        {
+            renderer.material = materialight;
+            Debug.Log("Heatpump highlighted with new material.");
+        }
+        else
+        {
+            Debug.LogWarning("Highlight material not assigned in inspector.");
+        }
+    }
+
+    private void UnlightHeatpump(string tag, Material materialt)
+    {
+        GameObject heatpump = GameObject.FindWithTag(tag);
+        if (heatpump == null)
+        {
+            Debug.LogWarning("No object with tag 'heatpump' found in the scene.");
+            return;
+        }
+
+        Renderer renderer = heatpump.GetComponent<Renderer>();
+        if (renderer == null)
+        {
+            Debug.LogWarning("Heatpump object does not have a Renderer component.");
+            return;
+        }
+
+        if (materialight != null)
+        {
+            renderer.material = materialt;
+            Debug.Log("Heatpump highlighted with new material.");
+        }
+        else
+        {
+            Debug.LogWarning("Highlight material not assigned in inspector.");
+        }
+    }
     public void StartDialogue()
     {
         dialoguePanel.SetActive(true);
@@ -95,6 +152,11 @@ public class DialogueManager : MonoBehaviour
             if (child.CompareTag("heatpump"))
             {
                 heatpump = child.gameObject;
+            }
+
+            if (child.CompareTag("stat"))
+            {
+                thermostat = child.gameObject;
             }
 
             // Recursively search deeper children
@@ -173,6 +235,52 @@ public class DialogueManager : MonoBehaviour
             FindSeasonObjectsInHierarchy(arObject);
             heatpump.SetActive(true);
 
+        }
+
+        if (index == 16)
+        {
+            GameObject arObject = GameObject.FindGameObjectWithTag("spawned"); // Replace with your AR object tag
+
+            FindSeasonObjectsInHierarchy(arObject);
+            thermostat.SetActive(true);
+
+        }
+
+        if (index == 18)
+        {
+            //lightup everything!
+
+            HighlightHeatpump("pv1");
+            HighlightHeatpump("pv2");
+            HighlightHeatpump("pv3");
+            HighlightHeatpump("pv4");
+            HighlightHeatpump("pv5");
+            HighlightHeatpump("pv6");
+            HighlightHeatpump("pv7");
+            HighlightHeatpump("pv8");
+            HighlightHeatpump("pv9");
+            HighlightHeatpump("pv10");
+            HighlightHeatpump("pv11");
+            HighlightHeatpump("pv12");
+            HighlightHeatpump("car1");
+            HighlightHeatpump("charg1");
+            HighlightHeatpump("powerwall1");
+            HighlightHeatpump("bat2");
+            HighlightHeatpump("heat1");
+            HighlightHeatpump("swit1");
+            HighlightHeatpump("swit2");
+            HighlightHeatpump("smart1");
+
+            /*
+            private GameObject solar;
+    private GameObject battery;
+    private GameObject cone;
+    private GameObject charger;
+    private GameObject soltovarrows;
+    private GameObject tesla;
+    private GameObject heatpump;
+    private GameObject thermostat;
+    */
         }
 
         // Disable next button while typing
