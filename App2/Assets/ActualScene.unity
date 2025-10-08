@@ -190,6 +190,131 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &41156476
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 41156478}
+  - component: {fileID: 41156477}
+  m_Layer: 0
+  m_Name: UIController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &41156477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 41156476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f923ae9ddd8d0943ae4cc9dcfc5dd2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dialoguePanel: {fileID: 1843358316}
+  dialogueText: {fileID: 1843358315}
+  nextButton: {fileID: 1843358314}
+  nextButtonText: {fileID: 1843358312}
+  solarDefaultMat: {fileID: 0}
+  switchboardDefaultMat: {fileID: 0}
+  smartenergyDefaultMat: {fileID: 0}
+  typingSpeed: 0.000001
+  dialogues:
+  - First, look for flat surfaces on your room, and wait for green surfaces to load
+    and show up on the screen. You can then tap in which surface you want to display
+    the experience.
+  - You can move, rotate and scale the model using touch gestures. When you're satisfied,
+    tap the Model Manipulation toggle to disable movement and lock the system in
+    place. You can turn manipulation back on later to reposition the model.
+  - This interactive simulation introduces core components of an energy-efficient
+    home. As technologies are added, you will observe real-time energy flows between
+    systems such as solar panels, battery storage, electric vehicles, and household
+    appliances.
+  - The goal is to understand how these systems work together to reduce consumption
+    and improve energy independence.
+  - Solar photovoltaic (PV) panels have been installed on the roof. These panels
+    convert sunlight into electricity, providing clean, renewable energy to the house.
+    The system starts generating power as soon as sunlight is available.
+  - The electricity produced by the solar panels can be used immediately to power
+    the house or stored in the battery for later use, ensuring continuous energy
+    supply during periods of low solar generation or high demand.
+  - A battery storage unit has been added to store the excess electricity generated
+    by the solar panels. This allows for the efficient use of solar energy, even
+    when the sun is not shining.
+  - The stored energy in the battery can be used when solar generation is insufficient,
+    ensuring that the house remains powered without relying on external grid sources,
+    even during nighttime or cloudy conditions.
+  - With the solar panels and battery storage in place, electricity is now directed
+    to power essential household appliances. Lighting, refrigeration, and other devices
+    are powered using stored solar energy, minimizing reliance on the external grid.
+  - This integration of solar and battery systems not only improves energy efficiency
+    but also reduces electricity costs, as the house can now operate independently
+    from the grid during certain hours.
+  - An electric vehicle (EV) charger has been installed near the house. The charger
+    allows for the stored solar energy to be used to charge an electric vehicle,
+    offering an eco-friendly alternative to conventional fuel sources.
+  - This EV charger supports sustainable transportation by ensuring that the vehicle
+    is powered by clean, renewable energy from the solar system, reducing carbon
+    emissions associated with fuel-powered vehicles.
+  - An electric vehicle has been connected to the charger. The stored energy flows
+    from the battery to the vehicle, demonstrating the capability of solar energy
+    to directly power transportation.
+  - By utilizing solar-generated electricity to charge the vehicle, the system contributes
+    to reducing the carbon footprint, offering a cleaner and more sustainable solution
+    for personal transportation.
+  - A heat pump system has been added. This energy-efficient system provides both
+    heating and cooling by transferring heat between the indoors and outdoors, using
+    significantly less energy compared to conventional systems.
+  - The heat pump is powered by the stored solar energy or directly from the solar
+    panels, helping to maintain comfortable indoor temperatures year-round while
+    reducing dependence on fossil fuels and grid electricity.
+  - A smart thermostat has been integrated into the system. This device automatically
+    adjusts the temperature within the house based on energy usage patterns, time
+    of day, and occupancy, ensuring optimal comfort and efficiency.
+  - By optimizing the use of solar energy, the smart thermostat further reduces reliance
+    on the grid, ensuring that heating and cooling are provided with minimal energy
+    consumption, particularly during peak solar hours.
+  - A household appliance, such as a washing machine, has been activated. The system
+    intelligently schedules appliances to run during periods of high solar energy
+    production, ensuring maximum energy efficiency and minimizing grid dependency.
+  - This smart scheduling ensures that appliances use clean energy whenever possible,
+    reducing strain on the battery and decreasing electricity costs by relying on
+    solar energy during peak sunlight hours.
+  - An energy monitoring system has been installed. This system provides real-time
+    tracking of energy production, consumption, and storage levels, giving insights
+    into how the system is performing.
+  - With energy monitoring, homeowners can make informed decisions about energy use,
+    identify areas for improvement, and ensure that the energy system is operating
+    at peak efficiency, optimizing both solar generation and battery storage.
+  - This simulation has demonstrated how integrating solar panels, battery storage,
+    electric vehicle charging, smart thermostats, and household appliances can create
+    a more energy-efficient, sustainable home.
+  - By reducing energy consumption, minimizing grid reliance, and utilizing renewable
+    energy sources, this system offers a comprehensive solution for reducing costs,
+    lowering carbon emissions, and improving energy independence.
+--- !u!4 &41156478
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 41156476}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 402.9232, y: 281.40988, z: 1.1864468}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &158049980
 GameObject:
   m_ObjectHideFlags: 0
@@ -1154,6 +1279,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1776337165}
+  - {fileID: 1843358313}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1433,6 +1559,158 @@ RectTransform:
   m_AnchoredPosition: {x: -297, y: 249}
   m_SizeDelta: {x: 256.5465, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1001 &1843358311
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1242831002}
+    m_Modifications:
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 1041.694
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 144.3343
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9004
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9004
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.9004
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 481
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -489
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6858189054161051213, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_Name
+      value: Panel
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+--- !u!114 &1843358312 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8528149072959871494, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+  m_PrefabInstance: {fileID: 1843358311}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!224 &1843358313 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+  m_PrefabInstance: {fileID: 1843358311}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1843358314 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3711095205920482813, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+  m_PrefabInstance: {fileID: 1843358311}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1843358315 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5914782865416606947, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+  m_PrefabInstance: {fileID: 1843358311}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &1843358316 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6858189054161051213, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+  m_PrefabInstance: {fileID: 1843358311}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2039505022
 GameObject:
   m_ObjectHideFlags: 0
@@ -1625,3 +1903,4 @@ SceneRoots:
   - {fileID: 1242831002}
   - {fileID: 14399288}
   - {fileID: 158049982}
+  - {fileID: 41156478}
