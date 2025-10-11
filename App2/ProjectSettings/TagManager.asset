@@ -35,6 +35,11 @@ TagManager:
   - powerwall1
   - smart1
   - bat2
+  - waterh
+  - wat1
+  - wat2
+  - wat3
+  - wat4
   layers:
   - Default
   - TransparentFX

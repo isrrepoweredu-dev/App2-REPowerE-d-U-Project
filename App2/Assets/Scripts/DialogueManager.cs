@@ -12,6 +12,7 @@ public class DialogueManager : MonoBehaviour
     public TextMeshProUGUI dialogueText; // Changed to TMP
     public Button nextButton;
     public TextMeshProUGUI nextButtonText; // Changed to TMP
+    public GameObject panel;
 
     public Material solarDefaultMat;
     public Material batteryDefaultMat;
@@ -41,6 +42,7 @@ public class DialogueManager : MonoBehaviour
     private GameObject tesla;
     private GameObject heatpump;
     private GameObject thermostat;
+    private GameObject water;
    
     void Start()
     {
@@ -159,6 +161,11 @@ public class DialogueManager : MonoBehaviour
                 thermostat = child.gameObject;
             }
 
+            if (child.CompareTag("waterh"))
+            {
+                water = child.gameObject;
+            }
+
             // Recursively search deeper children
             if (child.childCount > 0)
             {
@@ -242,11 +249,21 @@ public class DialogueManager : MonoBehaviour
             GameObject arObject = GameObject.FindGameObjectWithTag("spawned"); // Replace with your AR object tag
 
             FindSeasonObjectsInHierarchy(arObject);
+            water.SetActive(true);
+
+        }
+
+
+        if (index == 18)
+        {
+            GameObject arObject = GameObject.FindGameObjectWithTag("spawned"); // Replace with your AR object tag
+
+            FindSeasonObjectsInHierarchy(arObject);
             thermostat.SetActive(true);
 
         }
 
-        if (index == 18)
+        if (index == 20)
         {
             //lightup everything!
 
@@ -270,20 +287,18 @@ public class DialogueManager : MonoBehaviour
             HighlightHeatpump("swit1");
             HighlightHeatpump("swit2");
             HighlightHeatpump("smart1");
-
-            /*
-            private GameObject solar;
-    private GameObject battery;
-    private GameObject cone;
-    private GameObject charger;
-    private GameObject soltovarrows;
-    private GameObject tesla;
-    private GameObject heatpump;
-    private GameObject thermostat;
-    */
+            HighlightHeatpump("wat1");
+            HighlightHeatpump("wat2");
+            HighlightHeatpump("wat3");
+            HighlightHeatpump("wat4");
         }
 
-        // Disable next button while typing
+        if (index == 23)
+        {
+            panel.SetActive(true);
+        }
+
+            // Disable next button while typing
         if (nextButton != null)
         {
             nextButton.interactable = false;
