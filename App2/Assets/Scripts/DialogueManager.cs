@@ -301,7 +301,7 @@ public class DialogueManager : MonoBehaviour
             // Disable next button while typing
         if (nextButton != null)
         {
-            nextButton.interactable = false;
+            //nextButton.interactable = false;
         }
 
         // Start the typewriter effect
