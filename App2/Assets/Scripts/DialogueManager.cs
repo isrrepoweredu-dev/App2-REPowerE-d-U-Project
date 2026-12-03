@@ -1,8 +1,9 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+
 
 
 public class DialogueManager : MonoBehaviour
@@ -13,6 +14,8 @@ public class DialogueManager : MonoBehaviour
     public Button nextButton;
     public TextMeshProUGUI nextButtonText; // Changed to TMP
     public GameObject panel;
+    public TextMeshProUGUI modelManipulationText;
+    public TextMeshProUGUI imageUIText;
 
     public Material solarDefaultMat;
     public Material batteryDefaultMat;
@@ -29,7 +32,22 @@ public class DialogueManager : MonoBehaviour
 
     [Header("Dialogue Content")]
     [TextArea(3, 10)]
+    public string[] dialogues_EN;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_PT;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_ES;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_DE;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_SK;
     public string[] dialogues; // Set this in the Inspector
+
+
 
     private int currentDialogueIndex = 0;
     private bool isTyping = false;
@@ -49,12 +67,62 @@ public class DialogueManager : MonoBehaviour
         // Initialize the dialogue system
         if (nextButton != null)
         {
+            //LANGUAGE
+            switch (LanguageSwap.Current)
+            {
+                case "PT": nextButtonText.text = "Seguinte"; break;
+                case "ES": nextButtonText.text = "Siguiente"; break;
+                case "DE": nextButtonText.text = "Weiter"; break;
+                case "SK": nextButtonText.text = "Ďalej"; break;
+                default: nextButtonText.text = "Next"; break;
+            }
+
+
             nextButton.onClick.AddListener(NextDialogue);
         }
 
+        if (modelManipulationText != null)
+        {
+            switch (LanguageSwap.Current)
+            {
+                case "PT": modelManipulationText.text = "Manipulação da Casa"; break;
+                case "ES": modelManipulationText.text = "Manipulación de la casa"; break;
+                case "DE": modelManipulationText.text = "Steuerung umschalten"; break;
+                case "SK": modelManipulationText.text = "Manipulácia s modelom"; break;
+                default: modelManipulationText.text = "House Manipulation Toggle"; break;
+            }
+        }
+
+        if (imageUIText != null)
+        {
+            switch (LanguageSwap.Current)
+            {
+                case "PT": imageUIText.text = "Exemplo de uma casa energeticamente eficiente"; break;
+                case "ES": imageUIText.text = "Otro ejemplo de vivienda energéticamente eficiente."; break;
+                case "DE": imageUIText.text = "Ein weiteres Beispiel für ein energieeffizientes Haus"; break;
+                case "SK": imageUIText.text = "Ďalší príklad energeticky efektívneho domu"; break;
+                default: imageUIText.text = "Another instance of an energy efficient home"; break;
+            }
+        }
+
+
+        ApplyLanguage();
         // Start with the first dialogue
         StartDialogue();
     }
+
+    private void ApplyLanguage()
+    {
+        switch (LanguageSwap.Current)
+        {
+            case "PT": dialogues = dialogues_PT; break;
+            case "ES": dialogues = dialogues_ES; break;
+            case "DE": dialogues = dialogues_DE; break;
+            case "SK": dialogues = dialogues_SK; break;
+            default: dialogues = dialogues_EN; break;
+        }
+    }
+
     private void HighlightHeatpump(string tag)
     {
         GameObject heatpump = GameObject.FindWithTag(tag);

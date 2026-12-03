@@ -1,0 +1,13 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public static class LanguageSwap
+{
+    public static string Current
+    {
+        get => PlayerPrefs.GetString("LANG", "EN"); // default EN
+        set => PlayerPrefs.SetString("LANG", value);
+    }
+}
